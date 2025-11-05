@@ -1,0 +1,41 @@
+{
+  "name": "@bfr/api",
+  "version": "1.0.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bruinformula/custom-website"
+  },
+  "private": true,
+  "type": "module",
+  "sideEffects": false,
+  "types": "src/external-types.ts",
+  "scripts": {
+    "build": "rollup --config rollup.config.ts --configPlugin typescript --file ../../build/api/index.mjs",
+    "check-format": "prettier . --check",
+    "clean": "rm -rf coverage node_modules",
+    "fix": "prettier . --write && eslint . --fix",
+    "lint": "eslint .",
+    "start": "tsx watch scripts/run-dev-server.ts",
+    "type-check": "tsc",
+    "test": "vitest run"
+  },
+  "nx": {
+    "targets": {
+      "build": {
+        "outputs": [
+          "{workspaceRoot}/build/api/index.mjs"
+        ]
+      }
+    }
+  },
+  "dependencies": {
+    "@trpc/server": "^11.3.1",
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.0"
+  }
+}

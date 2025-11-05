@@ -1,0 +1,27 @@
+{
+    "namedInputs": {
+        "default": ["{projectRoot}/**/*", "sharedGlobals"],
+        "sharedGlobals": [],
+        "production": ["default"]
+    },
+    "targetDefaults": {
+        "build": {
+            "cache": true
+        },
+        "check-format": {
+            "cache": true
+        },
+        "copy-bats-config": {
+            "cache": true
+        },
+        "lint": {
+            "cache": true
+        },
+        "test": {
+            "cache": true
+        },
+        "type-check": {
+            "cache": true
+        }
+    }
+}

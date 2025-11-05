@@ -1,0 +1,20 @@
+{
+    "folders": [
+        {
+            "name": "Root",
+            "path": ".",
+        },
+        {
+            "name": "API",
+            "path": "packages/api",
+        },
+        {
+            "name": "UI",
+            "path": "packages/ui",
+        },
+    ],
+    "settings": {
+        "window.title": "Bruin Formula Racing",
+        "viceroy.workspaceSyncStrategy": "off",
+    }
+}
