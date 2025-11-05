@@ -5,7 +5,7 @@ export const SolutionsPage: FunctionComponent = () => {
   return (
     <Container>
       <div className="py-20">
-        <Header variant="h1" description="Discover how Neeki solves your challenges">
+        <Header variant="h1" description="Discover how Neeki solves your challenges :)">
           Solutions
         </Header>
       </div>
